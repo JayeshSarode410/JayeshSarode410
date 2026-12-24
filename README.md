@@ -2,7 +2,7 @@
 
 I'm a 3rd year Computer Science (Cybersecurity) student at Manipal University Jaipur, working toward a Blue Team role. I'm interested in threat detection, incident response, network security and security monitoring, and in where AI meets security.
 
-My projects have taken me through machine learning for intrusion detection, false data injection detection in PLC-controlled power systems, LLM prompt injection testing and full-stack development. I also interned at CyberSmithSecure, testing web applications for vulnerabilities.
+My projects have taken me through LLM prompt injection testing and full-stack development. I also interned at CyberSmithSecure, testing web applications for vulnerabilities.
 
 Currently I'm practising on TryHackMe (Top 20%) and measuring how well defenses hold up against prompt injection.
 
@@ -11,8 +11,6 @@ Always open to security projects, collaborations, hackathons and open source.
 ## 🚀 Featured Projects:
 
 - [**LLM Prompt Injection Harness**](https://github.com/JayeshSarode410/LLM-Prompt-Injection): measures how often a language model obeys injected instructions, and how much a defense helps
-- [**Network Intrusion Detection System**](https://github.com/JayeshSarode410/Network-Intrusion-Detection-System-Using-ML): Random Forest and ensemble models that detect malicious traffic
-- [**False Data Injection Detection**](https://github.com/JayeshSarode410/AI-Based-Detection-of-False-Data-Injection-in-PLC-Controlled-Power-Systems): spots when a simulated PLC/SCADA reports something the transformer isn't doing
 - [**Stock Analyzer**](https://github.com/JayeshSarode410/Stock-Analyzer): research terminal for NSE and US stocks
 
 ## 🌐 Socials:
