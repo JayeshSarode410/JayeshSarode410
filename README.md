@@ -47,8 +47,7 @@ Always open to security projects, collaborations, hackathons and open source.
 
 - CompTIA Network+
 - IBM Introduction to Cybersecurity Essentials
-- Excellence in Academics, Semester 1, Manipal University Jaipur
-- Top 150 of 700+ teams, Rewind & Recode Hackathon (IIIT Bhubaneswar)
+
 
 ## 📊 GitHub Stats:
 
