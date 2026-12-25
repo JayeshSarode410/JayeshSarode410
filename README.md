@@ -2,9 +2,9 @@
 
 I'm a 3rd year Computer Science (Cybersecurity) student at Manipal University Jaipur, working toward a Blue Team role. I'm interested in threat detection, incident response, network security and security monitoring, and in where AI meets security.
 
-My projects have taken me through LLM prompt injection testing and full-stack development. I also interned at CyberSmithSecure, testing web applications for vulnerabilities.
 
-Currently I'm practising on TryHackMe (Top 20%) and measuring how well defenses hold up against prompt injection.
+
+Currently I'm practising on TryHackMe and measuring how well defenses hold up against prompt injection.
 
 Always open to security projects, collaborations, hackathons and open source.
 
